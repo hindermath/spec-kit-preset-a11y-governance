@@ -1,10 +1,20 @@
 # A11Y Governance Preset
 
-<!-- current-package: 0.4.7 -->
+<!-- current-package: 0.4.8 -->
 
-Paketkennung: **v0.4.7**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.4.7-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+**Bedienung und Fehlerkorrektur / Interaction and recovery**
 
-<span lang="en">Package identity: v0.4.7. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+Prüfe je Bedienweg Fokus, Eingabe, Auswahl, ausgelöste Aktion, Rückmeldung und Korrektur. Erfasse je nach Oberfläche Größenänderung und Rückkehr zum Terminal sowie Lesereihenfolge, Sprachwechsel, Sprungziel und Rückweg im fertigen Dokument. Trenne automatische Prüfung, Simulation, persönliche Bedienung und Hilfsmittel. Ein Werkzeugwert allein belegt keine Konformität.
+
+<span lang="en">For each interaction record focus, input, selection, actual action, feedback and recovery. Where applicable check resize and terminal restoration, reading order, language changes, destinations and return links in the final document. Separate automated checks, simulation, personal use and assistive technology. A score alone cannot establish conformance.</span>
+
+DE: Das Installationsbeispiel gilt nach bestätigter Veröffentlichung.
+
+EN: Use the installation example after publication is verified.
+
+Paketkennung: **v0.4.8**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.4.8-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+
+<span lang="en">Package identity: v0.4.8. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](docs/release-0.4.5-validation.md).
 
@@ -183,7 +193,7 @@ location, and known target audiences, artifact types, and language level.*
 ### Veröffentlichter Tag / Published Tag
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-a11y-governance/archive/refs/tags/v0.4.7.zip --priority 40
+specify preset add --from https://github.com/hindermath/spec-kit-preset-a11y-governance/archive/refs/tags/v0.4.8.zip --priority 40
 specify preset info a11y-governance
 ```
 

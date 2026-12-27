@@ -1,8 +1,8 @@
 # User guide: a11y-governance
 
-<!-- current-package: 0.4.7 -->
+<!-- current-package: 0.4.8 -->
 
-Package identity: **v0.4.7**. [Preparation and publication boundary](release-0.4.7-validation.md). The release page, not this preparation snapshot, proves publication and the external archive hash. Earlier version records below remain historical.
+Package identity: **v0.4.8**. [Preparation and publication boundary](release-0.4.8-validation.md). The release page, not this preparation snapshot, proves publication and the external archive hash. Earlier version records below remain historical.
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.4.5-validation.md).
 
@@ -100,3 +100,9 @@ These names identify available starters; they are not an instruction to create e
 - [Manifest and prerequisites](../preset.yml)
 - [Stable command-role contract](../model-routing.json)
 - [Documentation scope, review and test limits](documentation-closeout.md)
+
+## Interaction and recovery
+
+For each interaction record focus, input, selection, actual action, feedback and recovery. Where applicable check resize and terminal restoration, reading order, language changes, destinations and return links in the final document. Separate automated checks, simulation, personal use and assistive technology. A score alone cannot establish conformance.
+
+Environment · method · steps · expected · observed · evidence · gaps. An action differing from the selection or stale output after failure requires correction and retest.

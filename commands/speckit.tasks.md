@@ -4,6 +4,12 @@ Before continuing, apply the A11Y Governance preset:
 - convert bilingual delivery work into explicit tasks
 - do not leave A11Y or language review implicit
 
+## Bedienung und Fehlerkorrektur / Interaction and recovery
+
+DE: Prüfe je Bedienweg Fokus, Eingabe, Auswahl, ausgelöste Aktion, Rückmeldung und Korrektur. Erfasse je nach Oberfläche Größenänderung und Rückkehr zum Terminal sowie Lesereihenfolge, Sprachwechsel, Sprungziel und Rückweg im fertigen Dokument. Trenne automatische Prüfung, Simulation, persönliche Bedienung und Hilfsmittel. Ein Werkzeugwert allein belegt keine Konformität.
+
+EN: For each interaction record focus, input, selection, actual action, feedback and recovery. Where applicable check resize and terminal restoration, reading order, language changes, destinations and return links in the final document. Separate automated checks, simulation, personal use and assistive technology. A score alone cannot establish conformance.
+
 {CORE_TEMPLATE}
 
 Audit-ready evidence requirement:

@@ -1,10 +1,10 @@
 # Nutzungsleitfaden: a11y-governance
 
-<!-- current-package: 0.4.7 -->
+<!-- current-package: 0.4.8 -->
 
-Paketkennung: **v0.4.7**. [Vorbereitung und Veröffentlichungsgrenze](release-0.4.7-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+Paketkennung: **v0.4.8**. [Vorbereitung und Veröffentlichungsgrenze](release-0.4.8-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
 
-<span lang="en">Package identity: v0.4.7. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+<span lang="en">Package identity: v0.4.8. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
 
 [Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](release-0.4.5-validation.md).
 
@@ -102,3 +102,9 @@ Diese Namen bezeichnen verfügbare Starter; sie sind kein Auftrag, jede Datei an
 - [Manifest und Voraussetzungen](../preset.yml)
 - [Stabiler Command-Rollenvertrag](../model-routing.json)
 - [Dokumentationsumfang, Sichtung und Prüfgrenzen](documentation-closeout.md)
+
+## Bedienung und Fehlerkorrektur
+
+Prüfe je Bedienweg Fokus, Eingabe, Auswahl, ausgelöste Aktion, Rückmeldung und Korrektur. Erfasse je nach Oberfläche Größenänderung und Rückkehr zum Terminal sowie Lesereihenfolge, Sprachwechsel, Sprungziel und Rückweg im fertigen Dokument. Trenne automatische Prüfung, Simulation, persönliche Bedienung und Hilfsmittel. Ein Werkzeugwert allein belegt keine Konformität.
+
+Umgebung · Methode · Schritte · Erwartung · Beobachtung · Beleg · offene Prüfung. Bei abweichender Aktion oder veraltetem Ergebnis nach einem Fehler den Ablauf korrigieren und erneut prüfen.

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "presetId": "a11y-governance",
+  "packageVersion": "0.4.8",
+  "historicalPublicationVersion": "0.4.5",
+  "candidate_status": "Prepared",
+  "release_status": "NotEstablishedAtPreparation",
+  "sourceCommit": "ad0b44774e3e3fb0f5c62aa3adfa283ff0d979d4",
+  "previousReleaseVersion": "0.4.7",
+  "externalPublicationEvidence": "https://github.com/hindermath/spec-kit-preset-a11y-governance/releases/tag/v0.4.8",
+  "runtimeChanged": false,
+  "generatorSchemaChanged": false,
+  "changeKind": "WorkflowGuidance",
+  "authorizationReference": "Approved generic preset implementation and PR preparation, 2026-12-27. No release authority.",
+  "preparedAt": "2026-12-27T00:57:42.589479+01:00"
+}
