@@ -115,6 +115,18 @@ foreach ($command in $catalog.commands.Keys) {
         Assert-DocRequirement ($text.Contains($command) -and $text.Contains($catalog.commands[$command])) 'equivalent role vocabulary'
     }
 }
+# DE/EN: Prüfe die installierbaren Texte / Check the shipped workflow contract.
+foreach ($surface in @('commands/speckit.tasks.md', 'templates/a11y-evidence-template.md')) {
+    $source = [IO.File]::ReadAllText((Join-Path $root $surface))
+    $marker = '## Bedienung und Fehlerkorrektur / Interaction and recovery'
+    $section = ($source -split [regex]::Escape($marker))
+    Assert-DocRequirement ($section.Count -eq 2) "one workflow section in $surface"
+    $body = ($section[1] -split '(?m)^## ')[0]
+    Assert-DocRequirement ($body -match '(?s)DE: .{40,}EN: .{40,}') "German and English guidance in $surface"
+    foreach ($term in @('focus', 'actual action', 'recovery')) {
+        Assert-DocRequirement ($body.Contains($term)) "missing $term in $surface"
+    }
+}
 $ownCount = Assert-DocRoutingCoverage $root
 $files = @(Get-Item -LiteralPath (Join-Path $root 'README.md'))
 foreach ($part in @('docs','commands','templates')) {

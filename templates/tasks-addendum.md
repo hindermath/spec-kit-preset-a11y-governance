@@ -33,3 +33,6 @@
 - Each task must name the target evidence file, the standard or governance checkpoint, and the expected decision: `Applicable`, `N/A`, or `Open`.
 - Add tasks to fill evidence rows with reviewer, date, evidence path, residual risk, and follow-up where relevant.
 - Add tasks to verify that no relevant checkpoint was silently omitted.
+
+- [ ] DE: Umgebung · Methode · Schritte · Erwartung · Beobachtung · Beleg · offene Prüfung. Bei abweichender Aktion oder veraltetem Ergebnis nach einem Fehler den Ablauf korrigieren und erneut prüfen.
+- [ ] EN: Environment · method · steps · expected · observed · evidence · gaps. An action differing from the selection or stale output after failure requires correction and retest.
