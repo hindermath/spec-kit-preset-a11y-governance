@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "presetId": "a11y-governance",
+  "packageVersion": "0.4.10",
+  "historicalPublicationVersion": "0.4.5",
+  "candidate_status": "Prepared",
+  "release_status": "NotEstablishedAtPreparation",
+  "sourceCommit": "53d6ce0a4804e971de2cb944508f4d1b797e4931",
+  "previousReleaseVersion": "0.4.9",
+  "externalPublicationEvidence": "https://github.com/hindermath/spec-kit-preset-a11y-governance/releases/tag/v0.4.10",
+  "runtimeChanged": false,
+  "generatorSchemaChanged": false,
+  "changeKind": "DocumentationPatch",
+  "authorizationReference": "Maintainer request for coordinated patch PRs and MergeAndSync. Publication is separate.",
+  "preparedAt": "2026-12-30T18:13:01.925265+00:00",
+  "commandsChanged": false,
+  "authorizationScope": "MergeAndSync"
+}
