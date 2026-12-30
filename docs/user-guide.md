@@ -1,10 +1,10 @@
 # A11Y Governance – Anleitung
 
-<!-- current-package: 0.4.9 -->
+<!-- current-package: 0.4.10 -->
 
 [English](user-guide.EN.md) · [Technische Referenz](../README.md)
 
-**v0.4.9** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-a11y-governance/releases/tag/v0.4.9) · [Versionshinweise v0.4.9](release-0.4.9-validation.md) · [Früherer Nachweis v0.4.5](release-0.4.5-validation.md)
+**v0.4.10** · [Veröffentlichung](https://github.com/hindermath/spec-kit-preset-a11y-governance/releases) · [Versionshinweise v0.4.10](release-0.4.10-validation.md) · [Früherer Nachweis v0.4.5](release-0.4.5-validation.md)
 
 [Start](#start) · [Beispiel](#example) · [Begriffe](#terms) · [Rollen](#routing) · [Fehlerhilfe](#help) · [Quellen](#references)
 
@@ -27,7 +27,7 @@ specify preset info a11y-governance
 specify preset resolve bilingual-content-check-template
 ~~~
 
-`info` soll `a11y-governance` in Version v0.4.9 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
+`info` soll `a11y-governance` in Version v0.4.10 zeigen. `resolve` zeigt, aus welcher Quelle die Vorlage stammt. Prüfe diese Quelle vor der Nutzung. Bei Abweichungen kläre zuerst das Projektprofil.
 
 <a id="example"></a>
 

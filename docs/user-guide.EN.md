@@ -1,10 +1,10 @@
 # A11Y Governance – User guide
 
-<!-- current-package: 0.4.9 -->
+<!-- current-package: 0.4.10 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.4.9** · [Release](https://github.com/hindermath/spec-kit-preset-a11y-governance/releases/tag/v0.4.9) · [Version notes v0.4.9](release-0.4.9-validation.md) · [Earlier record v0.4.5](release-0.4.5-validation.md)
+**v0.4.10** · [Release](https://github.com/hindermath/spec-kit-preset-a11y-governance/releases) · [Version notes v0.4.10](release-0.4.10-validation.md) · [Earlier record v0.4.5](release-0.4.5-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info a11y-governance
 specify preset resolve bilingual-content-check-template
 ~~~
 
-Expect `info` to show `a11y-governance` at v0.4.9. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `a11y-governance` at v0.4.10. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 
