@@ -1,6 +1,6 @@
 # A11Y Governance
 
-<!-- current-package: 0.4.8 -->
+<!-- current-package: 0.4.9 -->
 
 [Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
@@ -10,13 +10,13 @@ Prüfe, ob Menschen die Anleitung und die Bedienoberfläche mit unterschiedliche
 
 ## Einstieg / Getting started
 
-**v0.4.8** · Spec Kit `>=0.8.0` · Priorität / Priority **40**
+**v0.4.9** · Spec Kit `>=0.8.0` · Priorität / Priority **40**
 
 1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
 2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info a11y-governance` mit der [Paketbeschreibung](preset.yml).
 3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-a11y-governance/releases/tag/v0.4.8) · [Versionshinweise v0.4.8](docs/release-0.4.8-validation.md) · [Früherer Nachweis v0.4.5](docs/release-0.4.5-validation.md)
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-a11y-governance/releases/tag/v0.4.9) · [Versionshinweise v0.4.9](docs/release-0.4.9-validation.md) · [Früherer Nachweis v0.4.5](docs/release-0.4.5-validation.md)
 
 **English**
 
@@ -34,7 +34,7 @@ Prüfe je Bedienweg Fokus, Eingabe, Auswahl, ausgelöste Aktion, Rückmeldung un
 
 <span lang="en">For each interaction record focus, input, selection, actual action, feedback and recovery. Where applicable check resize and terminal restoration, reading order, language changes, destinations and return links in the final document. Separate automated checks, simulation, personal use and assistive technology. A score alone cannot establish conformance.</span>
 
-Version: `0.4.8`
+Version: `0.4.9`
 Status: Veröffentlichung über die Release-Seite prüfen / verify publication on the release page
 Priority: `40`
 Requires: Spec-Kit `>=0.8.0` (uses the `wrap` and `append` composition
@@ -193,7 +193,7 @@ location, and known target audiences, artifact types, and language level.*
 ### Veröffentlichter Tag / Published Tag
 
 ```bash
-specify preset add --from https://github.com/hindermath/spec-kit-preset-a11y-governance/archive/refs/tags/v0.4.8.zip --priority 40
+specify preset add --from https://github.com/hindermath/spec-kit-preset-a11y-governance/archive/refs/tags/v0.4.9.zip --priority 40
 specify preset info a11y-governance
 ```
 
